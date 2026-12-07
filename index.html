@@ -1,24 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Seoyeon Lee, Ph.D. student at KAIST Graduate School of Culture Technology. Research on empathic dialogue evaluation, multimodal sentiment analysis, and personalized humor.">
+  <meta name="description" content="Seoyeon Lee, Ph.D. student at KAIST Graduate School of Culture Technology. Research on empathic dialogue, emotion analysis, and human-AI interaction.">
   <title>Seoyeon Lee</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* English / Korean switch */
+    html[data-lang="en"] .ko,
+    html[data-lang="ko"] .en { display: none !important; }
+    .topbar-right { display: flex; align-items: center; gap: 22px; }
+    .lang { display: flex; gap: 2px; border: 1px solid var(--line); border-radius: 6px; padding: 2px; }
+    .lang button {
+      font: inherit; font-size: 12px; color: var(--muted); background: none;
+      border: 0; border-radius: 4px; padding: 1px 7px; cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] { color: var(--ink); background: #ebe7e2; }
+    .award { font-size: 13px; color: var(--warn); margin-left: 6px; white-space: nowrap; }
+    @media (max-width: 580px) {
+      .topbar-right { gap: 10px; }
+      .menu { gap: 10px; }
+      .lang button { padding: 1px 5px; }
+    }
+  </style>
 </head>
 <body>
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" class="brand">Seoyeon Lee</a>
-      <ul class="menu">
-        <li><a href="#news">News</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-      </ul>
+      <a href="#" class="brand"><span class="en">Seoyeon Lee</span><span class="ko">이서연</span></a>
+      <div class="topbar-right">
+        <ul class="menu">
+          <li><a href="#news"><span class="en">News</span><span class="ko">소식</span></a></li>
+          <li><a href="#research"><span class="en">Research</span><span class="ko">연구</span></a></li>
+          <li><a href="#publications"><span class="en">Publications</span><span class="ko">논문</span></a></li>
+          <li><a href="#projects"><span class="en">Projects</span><span class="ko">프로젝트</span></a></li>
+          <li><a href="#education"><span class="en">Education</span><span class="ko">학력</span></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="ko" aria-pressed="false">한</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -30,23 +54,29 @@
         <img src="profile.jpg" alt="Seoyeon Lee">
         <div>
           <h1>Seoyeon Lee<span class="name-ko">이서연</span></h1>
-          <p class="keywords">Empathic Dialogue · Multimodal Sentiment · Personalized Humor</p>
-          <p class="bio">
-            I am a Ph.D. student at the Graduate School of Culture Technology, KAIST,
-            in the Social Computing Lab advised by
-            <a href="https://sociology.kaist.ac.kr/" target="_blank" rel="noopener">Wonjae Lee</a>.
-            I work on natural language processing and dialogue systems, with a focus on
-            how to evaluate empathy in conversation. I also study multimodal aspect-based
-            sentiment analysis, humor generation and personalization, and sound-based
-            interactive systems.
+          <p class="keywords">Empathic Dialogue · Emotion Analysis · Human-AI Interaction</p>
+          <p class="bio en">
+            I am a Ph.D. student at the Graduate School of Culture Technology, KAIST, and a member of the Social Computing
+            Lab, advised by <a href="https://sociology.kaist.ac.kr/" target="_blank" rel="noopener">Wonjae Lee</a>.
+            My research focuses on empathic dialogue systems, emotion
+            analysis, and human-AI interaction. I am particularly interested in understanding how AI systems perceive
+            and respond to human emotions, and how to evaluate the quality of emotionally supportive conversations.
+            My broader research interests include natural language processing, conversational AI, and multimodal sentiment analysis.
+          </p>
+          <p class="bio ko">
+            KAIST 문화기술대학원 박사과정생이며,
+            <a href="https://sociology.kaist.ac.kr/" target="_blank" rel="noopener">이원재</a> 교수님의 지도 아래
+            Social Computing Lab에서 연구하고 있습니다. 공감 대화 시스템, 감정 분석, 인간-AI 상호작용을 연구하며,
+            특히 AI가 사람의 감정을 어떻게 인식하고 반응하는지, 그리고 정서적 지지 대화의 질을 어떻게 평가할 수 있는지에
+            관심이 있습니다. 더 넓게는 자연어처리, 대화형 AI, 멀티모달 감정 분석에 관심을 두고 있습니다.
           </p>
           <div class="contacts">
-            <!-- TODO: Google Scholar 주소가 있으면 아래 줄 주석 해제 -->
-            <!-- <a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Google Scholar</a> -->
+            <a href="https://scholar.google.com/citations?view_op=list_works&hl=ko&user=_VL8t1UAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
             <a href="https://github.com/isyndy3" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://orcid.org/0009-0001-3550-0318" target="_blank" rel="noopener">ORCID</a>
+            <a href="https://www.linkedin.com/in/%EC%84%9C%EC%97%B0-%EC%9D%B4-75b195256/" target="_blank" rel="noopener">LinkedIn</a>
             <!-- TODO: cv/ 폴더에 CV PDF를 넣고 주석 해제 -->
             <!-- <a href="cv/SeoyeonLee_CV.pdf" target="_blank" rel="noopener">CV</a> -->
+            <!-- id는 "mail" 그대로 두세요. 주소는 아래 스크립트에서 붙습니다. -->
             <a id="mail">Email</a>
           </div>
         </div>
@@ -55,83 +85,113 @@
 
     <!-- ───────── News ───────── -->
     <section class="block" id="news">
-      <h2 class="label">News</h2>
+      <h2 class="label"><span class="en">News</span><span class="ko">소식</span></h2>
       <ul class="news">
-        <!-- TODO: 실제로 발표했으면 유지, 아니면 삭제 -->
         <li>
           <time>Dec 2026</time>
-          <span>Presented at the Korean Complex Systems Society Conference 2026
-            <em>Evaluating Retrieval Signals Across Distinct Goals of Emotional Support Conversation</em>
-          </span>
-        </li>
-        <li>
-          <time>Oct 2026</time>
-          <span>Paper submitted to COLING 2027 via ACL Rolling Review
+          <span>
+            <span class="en">Presented at the Korean Complex Systems Society Conference 2026 (Sookmyung Women's University, Seoul)</span>
+            <span class="ko">2026 한국복잡계학회 학술대회 발표 (숙명여자대학교)</span>
             <em>Evaluating Retrieval Signals Across Distinct Goals of Emotional Support Conversation</em>
           </span>
         </li>
         <li>
           <time>Mar 2026</time>
-          <span>Started Ph.D. at KAIST Graduate School of Culture Technology</span>
+          <span>
+            <span class="en">Started Ph.D. at KAIST Graduate School of Culture Technology</span>
+            <span class="ko">KAIST 문화기술대학원 박사과정 입학</span>
+          </span>
         </li>
         <li>
           <time>Dec 2025</time>
-          <span>Completed M.S. at KAIST Graduate School of Culture Technology</span>
+          <span>
+            <span class="en">Completed M.S. at KAIST Graduate School of Culture Technology</span>
+            <span class="ko">KAIST 문화기술대학원 석사 졸업</span>
+          </span>
         </li>
       </ul>
     </section>
 
     <!-- ───────── Research ───────── -->
     <section class="block prose" id="research">
-      <h2 class="label">Research</h2>
-      <p>
-        My research asks how machines can respond to people in ways that feel understood,
-        and how we can measure whether they do.
-      </p>
-      <p>
-        <strong>Empathic Dialogue.</strong> I study retrieval-augmented emotional support
-        conversation systems. Comparing semantic, emotion-based, and appraisal-based retrieval
-        signals across five dimensions of empathic responsiveness, I find that appraisal-based
-        retrieval improves interpretation but lowers helpfulness and coherence.
-      </p>
-      <p>
-        <strong>Multimodal Sentiment.</strong> I build aspect-based sentiment analysis methods
-        that decide when to fuse text and images, using uncertainty to select modalities
-        for Korean e-commerce reviews.
-      </p>
-      <p>
-        <strong>Personalization &amp; Creativity.</strong> I explore personalized humor alignment
-        for vision-language models and interactive systems that turn voice, face, and gesture
-        into sound.
-      </p>
+      <h2 class="label"><span class="en">Research</span><span class="ko">연구</span></h2>
+
+      <div class="en">
+        <p>
+          My research asks how machines can respond to people in ways that feel understood,
+          and how we can measure whether they do.
+        </p>
+        <p>
+          <strong>Empathic Dialogue.</strong> I study retrieval-augmented emotional support
+          conversation systems. Comparing semantic, emotion-based, and appraisal-based retrieval
+          signals across five dimensions of empathic responsiveness, I find that appraisal-based
+          retrieval improves interpretation but lowers helpfulness and coherence.
+        </p>
+        <p>
+          <strong>Emotion Analysis.</strong> I build methods that read emotion from multiple
+          signals, from multimodal aspect-based sentiment analysis that decides when to fuse
+          text and images to emotion classification from speech, text, and physiological data.
+        </p>
+        <p>
+          <strong>Human-AI Interaction.</strong> I explore personalized humor alignment for
+          vision-language models and interactive systems that turn voice, face, and gesture into sound.
+        </p>
+      </div>
+
+      <div class="ko">
+        <p>
+          기계가 사람에게 ‘이해받았다’고 느껴지도록 반응하려면 어떻게 해야 하는지,
+          그리고 그것을 어떻게 측정할 수 있는지를 연구합니다.
+        </p>
+        <p>
+          <strong>공감 대화.</strong> 검색 증강 정서지원대화 시스템을 연구합니다. 의미·감정·평가(appraisal) 기반
+          검색 신호를 공감적 반응성의 다섯 차원에서 비교한 결과, appraisal 기반 검색은 Interpretation을 높이지만
+          Helpfulness와 Coherence는 낮춘다는 것을 확인했습니다.
+        </p>
+        <p>
+          <strong>감정 분석.</strong> 텍스트와 이미지를 언제 융합할지 판단하는 멀티모달 속성 기반 감정 분석부터
+          음성·텍스트·생체 신호를 활용한 감정 분류까지, 여러 신호에서 감정을 읽어내는 방법을 연구합니다.
+        </p>
+        <p>
+          <strong>인간-AI 상호작용.</strong> 비전-언어 모델의 개인화된 유머 정렬, 목소리·얼굴·몸짓을 소리로
+          바꾸는 인터랙티브 시스템을 탐구합니다.
+        </p>
+      </div>
     </section>
 
     <!-- ───────── Publications ───────── -->
     <section class="block" id="publications">
       <div class="label-row">
-        <h2 class="label">Publications</h2>
-        <!-- <span class="hint">* Equal contribution</span> -->
+        <h2 class="label"><span class="en">Publications &amp; Presentations</span><span class="ko">논문 및 발표</span></h2>
       </div>
 
       <ul class="items">
         <li class="item">
           <p class="item-title">Evaluating Retrieval Signals Across Distinct Goals of Emotional Support Conversation</p>
-          <!-- TODO: 공저자 목록 채우기 -->
-          <p class="item-authors"><b>Seoyeon Lee</b>, et al.</p>
+          <!-- TODO: 공저자가 있으면 추가 (예: <b>Seoyeon Lee</b>, Wonjae Lee) -->
+          <p class="item-authors"><b>Seoyeon Lee</b></p>
           <div class="item-meta">
-            <span class="venue">COLING 2027 (ARR)</span>
-            <span class="tag review">Under review</span>
+            <span class="venue en">Korean Complex Systems Society Conference 2026</span>
+            <span class="venue ko">2026 한국복잡계학회 학술대회</span>
+            <span>· Seoul</span>
           </div>
         </li>
 
         <li class="item">
-          <p class="item-title">To Fuse or Not to Fuse? Uncertainty-Aware Modality Selection for Aspect-Based Sentiment Analysis in E-Commerce</p>
-          <!-- TODO: 공저자 목록 확인 -->
-          <p class="item-authors"><b>Seoyeon Lee</b>, Wonjae Lee</p>
+          <p class="item-title">
+            <span class="en">An Emotion Classification Model Based on Decision Fusion Using Multi-modal Data</span>
+            <span class="ko">멀티 모달 데이터를 활용한 결정 융합 기반 감정 분류 모델</span>
+            <span class="award en">ETRI President's Award</span>
+            <span class="award ko">ETRI 연구원장상</span>
+          </p>
+          <p class="item-authors"><b>Seoyeon Lee</b>, W. Kim</p>
           <div class="item-meta">
-            <span class="venue">Information Technology &amp; Management</span>
-            <!-- TODO: 현재 상태에 맞게 수정 -->
-            <span class="tag review">Under review</span>
+            <span class="venue en">Korea Computer Congress (KCC) 2022</span>
+            <span class="venue ko">한국컴퓨터종합학술대회 (KCC 2022)</span>
+            <span>· Jeju</span>
+          </div>
+          <div class="buttons">
+            <a href="https://github.com/isyndy3/EmotionClassifier" target="_blank" rel="noopener">Code</a>
           </div>
         </li>
       </ul>
@@ -139,27 +199,39 @@
 
     <!-- ───────── Projects ───────── -->
     <section class="block" id="projects">
-      <h2 class="label">Projects</h2>
+      <h2 class="label"><span class="en">Projects</span><span class="ko">프로젝트</span></h2>
       <ul class="items">
         <li class="item">
           <p class="item-title">UHaHa: User-specific Human-aligned Humor Adaptation</p>
-          <p class="item-desc">Rank-based, personalized humor alignment for vision-language models. Released Kogiri, a Korean Ogiri image-caption corpus, and introduced a Humor Trajectory Graph.</p>
+          <p class="item-desc en">Personalized humor alignment for vision-language models using relative preferences. Built and released Kogiri, a Korean image-caption humor corpus.</p>
+          <p class="item-desc ko">상대적·개인적 선호에 기반한 비전-언어 모델 유머 정렬. 한국어 이미지–캡션 유머 코퍼스 Kogiri 구축 및 공개.</p>
           <div class="item-meta"><span>2026</span></div>
-          <!-- <div class="buttons"><a href="#">Code</a><a href="#">Dataset</a></div> -->
         </li>
         <li class="item">
           <p class="item-title">Inner Sound</p>
-          <p class="item-desc">Maps voice, face, emotion, and gesture to a personalized “Sound Identity” through crossmodal correspondence and movement sonification.</p>
+          <p class="item-desc en">Turns voice, face, emotion, and gesture into a personalized “Sound Identity” through crossmodal correspondence and movement sonification.</p>
+          <p class="item-desc ko">목소리·얼굴·감정·제스처를 교차감각 대응과 움직임 소니피케이션으로 개인화된 ‘Sound Identity’로 변환하는 시스템.</p>
           <div class="item-meta"><span>2026</span></div>
         </li>
         <li class="item">
-          <p class="item-title">Sentiment Shifts in Korean News Coverage Around Martial Law</p>
-          <p class="item-desc">Aspect-based sentiment analysis of government-related coverage in major Korean newspapers before and after December 3, 2024.</p>
-          <div class="item-meta"><span>2025 – present</span></div>
+          <p class="item-title">To Fuse or Not to Fuse? Uncertainty-Aware Modality Selection for Aspect-Based Sentiment Analysis in E-Commerce</p>
+          <p class="item-desc en">Shows that multimodal fusion helps only when perceived uncertainties align, and proposes a category-level modality selection policy for e-commerce reviews.</p>
+          <p class="item-desc ko">지각된 불확실성이 정합할 때만 멀티모달 융합이 효과적임을 보이고, 카테고리 단위 모달리티 선택 정책을 제안.</p>
+          <div class="item-meta"><span>2025</span></div>
         </li>
         <li class="item">
-          <p class="item-title">Co-ShopAR</p>
-          <p class="item-desc">A multimodal LLM-based collaborative AR grocery shopping assistant.</p>
+          <p class="item-title">
+            <span class="en">Sentiment Shifts in Korean News Coverage Around Martial Law</span>
+            <span class="ko">계엄령 전후 한국 주요 언론의 정부 관련 감정 변화 분석</span>
+          </p>
+          <p class="item-desc en">Aspect-based sentiment analysis comparing conservative and progressive newspapers before and after December 3, 2024.</p>
+          <p class="item-desc ko">2024년 12월 3일 전후 보수·진보 언론의 정부 관련 보도를 속성 기반 감정 분석으로 비교.</p>
+          <div class="item-meta"><span class="en">2025 – present</span><span class="ko">2025 – 현재</span></div>
+        </li>
+        <li class="item">
+          <p class="item-title">Co-ShopAR: Multi-Modal LLM-Based Collaborative AR Grocery Shopping Assistance System</p>
+          <p class="item-desc en">A collaborative AR shopping assistant built with Unity and AR Foundation, refined through usability testing.</p>
+          <p class="item-desc ko">Unity와 AR Foundation으로 구현하고 사용성 테스트로 개선한 협업형 AR 장보기 어시스턴트.</p>
           <div class="item-meta"><span>2024</span></div>
         </li>
       </ul>
@@ -167,26 +239,26 @@
 
     <!-- ───────── Education ───────── -->
     <section class="block" id="education">
-      <h2 class="label">Education</h2>
+      <h2 class="label"><span class="en">Education</span><span class="ko">학력</span></h2>
       <ul class="edu">
         <li>
           <div>
-            <p class="deg">Ph.D. in Culture Technology</p>
-            <p class="where">KAIST · Social Computing Lab</p>
+            <p class="deg"><span class="en">Ph.D. in Culture Technology</span><span class="ko">문화기술학 박사과정</span></p>
+            <p class="where"><span class="en">KAIST</span><span class="ko">KAIST 문화기술대학원</span> · Social Computing Lab</p>
           </div>
-          <time>2026 – present</time>
+          <time><span class="en">2026 – present</span><span class="ko">2026 – 현재</span></time>
         </li>
         <li>
           <div>
-            <p class="deg">M.S. in Culture Technology</p>
-            <p class="where">KAIST · Social Computing Lab</p>
+            <p class="deg"><span class="en">M.S. in Culture Technology</span><span class="ko">문화기술학 석사</span></p>
+            <p class="where"><span class="en">KAIST</span><span class="ko">KAIST 문화기술대학원</span> · Social Computing Lab</p>
           </div>
           <time>2023 – 2025</time>
         </li>
         <li>
           <div>
-            <p class="deg">B.A. in Communication (Journalism &amp; Broadcasting)</p>
-            <p class="where">Sogang University</p>
+            <p class="deg"><span class="en">B.A. in Communication (Journalism &amp; Broadcasting)</span><span class="ko">커뮤니케이션학부 (신문방송학) 학사</span></p>
+            <p class="where"><span class="en">Sogang University</span><span class="ko">서강대학교</span></p>
           </div>
           <time>2017 – 2023</time>
         </li>
@@ -201,9 +273,30 @@
     // Email is assembled at runtime so it isn't sitting in the HTML for scrapers.
     (function () {
       var a = document.getElementById('mail');
+      if (!a) return;
       var addr = ['0327seoyeon', 'kaist.ac.kr'].join('@');
       a.href = 'mailto:' + addr;
       a.title = addr;
+    })();
+
+    // English / Korean switch (remembers the last choice on this browser).
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll('[data-set-lang]');
+      function setLang(lang) {
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+        });
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+      }
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      setLang(saved === 'ko' || saved === 'en' ? saved : 'en');
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+      });
     })();
 
     // Highlight the menu item for the section currently under the top bar.
