@@ -26,6 +26,18 @@
       .lang { flex-shrink: 0; }
       .lang button { padding: 1px 5px; }
     }
+    .photo { margin-top: 8px; }
+    .photo summary {
+      display: inline-block; font-size: 13px; color: var(--accent); cursor: pointer;
+      list-style: none; user-select: none;
+    }
+    .photo summary::-webkit-details-marker { display: none; }
+    .photo summary::before { content: "▸ "; }
+    .photo[open] summary::before { content: "▾ "; }
+    .photo img {
+      display: block; width: 100%; max-width: 480px; margin-top: 10px;
+      border-radius: 8px; border: 1px solid var(--line);
+    }
   </style>
 </head>
 <body>
@@ -128,6 +140,10 @@
             <span class="venue ko">2026 한국복잡계학회 학술대회</span>
             <span>· Seoul</span>
           </div>
+          <details class="photo">
+            <summary><span class="en">Photos</span><span class="ko">사진 보기</span></summary>
+            <img src="images/2026KCSS.jpg" alt="KCSS">
+          </details>
         </li>
 
         <li class="item">
