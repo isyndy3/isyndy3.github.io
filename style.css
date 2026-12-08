@@ -84,7 +84,7 @@ main { max-width: var(--width); margin: 0 auto; padding: 0 24px 32px; }
 .contacts a:hover { color: var(--ink); border-color: var(--line); }
 
 /* News */
-.news { list-style: none; max-height: 280px; overflow-y: auto; padding-right: 8px;
+.news { list-style: none; padding-right: 8px;
         scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .news li {
   display: grid; grid-template-columns: 76px 1fr; gap: 20px; align-items: baseline;
