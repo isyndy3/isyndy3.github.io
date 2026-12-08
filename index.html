@@ -19,8 +19,11 @@
     .lang button[aria-pressed="true"] { color: var(--ink); background: #ebe7e2; }
     .award { font-size: 13px; color: var(--warn); margin-left: 6px; white-space: nowrap; }
     @media (max-width: 580px) {
-      .topbar-right { gap: 10px; }
-      .menu { gap: 10px; }
+      .topbar-inner { padding: 0 14px; }
+      .topbar-right { gap: 10px; min-width: 0; flex: 1; justify-content: space-between; }
+      .menu { gap: 12px; min-width: 0; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+      .menu::-webkit-scrollbar { display: none; }
+      .lang { flex-shrink: 0; }
       .lang button { padding: 1px 5px; }
     }
   </style>
@@ -33,10 +36,11 @@
       <div class="topbar-right">
         <ul class="menu">
           <li><a href="#news"><span class="en">News</span><span class="ko">소식</span></a></li>
-          <li><a href="#research"><span class="en">Research</span><span class="ko">연구</span></a></li>
           <li><a href="#publications"><span class="en">Publications</span><span class="ko">논문</span></a></li>
           <li><a href="#projects"><span class="en">Projects</span><span class="ko">프로젝트</span></a></li>
+          <li><a href="#awards"><span class="en">Awards</span><span class="ko">수상</span></a></li>
           <li><a href="#education"><span class="en">Education</span><span class="ko">학력</span></a></li>
+          <li><a href="#certificates"><span class="en">Certificates</span><span class="ko">자격증</span></a></li>
         </ul>
         <div class="lang" role="group" aria-label="Language">
           <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
@@ -96,35 +100,6 @@
           </span>
         </li>
         <li>
-          <time>Nov 2026</time>
-          <span>
-            <span class="en">Exhibited MineD at CT Scape</span>
-            <span class="ko">CT Scape에서 MineD 전시</span>
-            <em>Lifelog-based healing chatbot · CTxAI Micro Degree</em>
-          </span>
-        </li>
-        <li>
-          <time>Nov 2026</time>
-          <span>
-            <span class="en">Taught a hands-on class, “Building an AI That Comforts,” in a Big Data course at KAIST Dogok Campus</span>
-            <span class="ko">KAIST 도곡캠퍼스 빅데이터 과정에서 ‘위로하는 AI 만들기’ 실습 클래스 진행</span>
-          </span>
-        </li>
-        <li>
-          <time>Mar 2026</time>
-          <span>
-            <span class="en">Started Ph.D. at KAIST Graduate School of Culture Technology</span>
-            <span class="ko">KAIST 문화기술대학원 박사과정 입학</span>
-          </span>
-        </li>
-        <li>
-          <time>Dec 2025</time>
-          <span>
-            <span class="en">Completed M.S. at KAIST Graduate School of Culture Technology</span>
-            <span class="ko">KAIST 문화기술대학원 석사 졸업</span>
-          </span>
-        </li>
-        <li>
           <time>Jul 2022</time>
           <span>
             <span class="en">Presented at the Korea Computer Congress (KCC) 2022 (Jeju)</span>
@@ -135,59 +110,13 @@
       </ul>
     </section>
 
-    <!-- ───────── Research ───────── -->
-    <section class="block prose" id="research">
-      <h2 class="label"><span class="en">Research</span><span class="ko">연구</span></h2>
-
-      <div class="en">
-        <p>
-          My research asks how machines can respond to people in ways that feel understood,
-          and how we can measure whether they do.
-        </p>
-        <p>
-          <strong>Empathic Dialogue.</strong> I study retrieval-augmented emotional support
-          conversation systems. Comparing semantic, emotion-based, and appraisal-based retrieval
-          signals across five dimensions of empathic responsiveness, I find that appraisal-based
-          retrieval improves interpretation but lowers helpfulness and coherence.
-        </p>
-        <p>
-          <strong>Emotion Analysis.</strong> I build methods that read emotion from multiple
-          signals, from multimodal aspect-based sentiment analysis that decides when to fuse
-          text and images to emotion classification from speech, text, and physiological data.
-        </p>
-        <p>
-          <strong>Human-AI Interaction.</strong> I explore personalized humor alignment for
-          vision-language models and interactive systems that turn voice, face, and gesture into sound.
-        </p>
-      </div>
-
-      <div class="ko">
-        <p>
-          기계가 사람에게 ‘이해받았다’고 느껴지도록 반응하려면 어떻게 해야 하는지,
-          그리고 그것을 어떻게 측정할 수 있는지를 연구합니다.
-        </p>
-        <p>
-          <strong>공감 대화.</strong> 검색 증강 정서지원대화 시스템을 연구합니다. 의미·감정·평가(appraisal) 기반
-          검색 신호를 공감적 반응성의 다섯 차원에서 비교한 결과, appraisal 기반 검색은 Interpretation을 높이지만
-          Helpfulness와 Coherence는 낮춘다는 것을 확인했습니다.
-        </p>
-        <p>
-          <strong>감정 분석.</strong> 텍스트와 이미지를 언제 융합할지 판단하는 멀티모달 속성 기반 감정 분석부터
-          음성·텍스트·생체 신호를 활용한 감정 분류까지, 여러 신호에서 감정을 읽어내는 방법을 연구합니다.
-        </p>
-        <p>
-          <strong>인간-AI 상호작용.</strong> 비전-언어 모델의 개인화된 유머 정렬, 목소리·얼굴·몸짓을 소리로
-          바꾸는 인터랙티브 시스템을 탐구합니다.
-        </p>
-      </div>
-    </section>
-
-    <!-- ───────── Publications ───────── -->
+    <!-- ───────── Publications & Conferences ───────── -->
     <section class="block" id="publications">
       <div class="label-row">
-        <h2 class="label"><span class="en">Publications &amp; Presentations</span><span class="ko">논문 및 발표</span></h2>
+        <h2 class="label"><span class="en">Publications &amp; Conferences</span><span class="ko">논문 및 학술발표</span></h2>
       </div>
 
+      <h3 class="group"><span class="en">Presented</span><span class="ko">발표</span></h3>
       <ul class="items">
         <li class="item">
           <p class="item-title">Evaluating Retrieval Signals Across Distinct Goals of Emotional Support Conversation</p>
@@ -218,6 +147,28 @@
           </div>
         </li>
       </ul>
+
+      <h3 class="group"><span class="en">Under Review</span><span class="ko">심사 중</span></h3>
+      <ul class="items">
+        <li class="item">
+          <p class="item-title">Evaluating Retrieval Signals Across Distinct Goals of Emotional Support Conversation</p>
+          <!-- TODO: 공저자가 있으면 추가 -->
+          <p class="item-authors"><b>Seoyeon Lee</b></p>
+          <div class="item-meta">
+            <span class="venue">COLING 2027 (ARR)</span>
+            <span class="tag review"><span class="en">Under review</span><span class="ko">심사 중</span></span>
+          </div>
+        </li>
+
+        <li class="item">
+          <p class="item-title">To Fuse or Not to Fuse? Uncertainty-Aware Modality Selection for Aspect-Based Sentiment Analysis in E-Commerce</p>
+          <p class="item-authors"><b>Seoyeon Lee</b>, Wonjae Lee</p>
+          <div class="item-meta">
+            <span class="venue">Information Technology &amp; Management</span>
+            <span class="tag review"><span class="en">Under review</span><span class="ko">심사 중</span></span>
+          </div>
+        </li>
+      </ul>
     </section>
 
     <!-- ───────── Projects ───────── -->
@@ -226,8 +177,8 @@
       <ul class="items">
         <li class="item">
           <p class="item-title">MineD</p>
-          <p class="item-desc en">A healing chatbot that helps users revisit their past through their personal lifelog data. Joint project of Herizon and the Social Computing Lab, CTxAI Micro Degree.</p>
-          <p class="item-desc ko">개인 라이프로그 데이터를 바탕으로 자신의 과거를 돌아보며 위로받는 힐링 챗봇. CTxAI 마이크로디그리 과정, Herizon·Social Computing Lab 공동 프로젝트.</p>
+          <p class="item-desc en">A healing chatbot that helps users revisit their past through their personal lifelog data. Joint project of Herizon and the Social Computing Lab, CTxAI Micro Degree. Exhibited at CT Scape (Nov 2026).</p>
+          <p class="item-desc ko">개인 라이프로그 데이터를 바탕으로 자신의 과거를 돌아보며 위로받는 힐링 챗봇. CTxAI 마이크로디그리 과정, Herizon·Social Computing Lab 공동 프로젝트. CT Scape 전시 (2026.11).</p>
           <div class="item-meta"><span>2026</span></div>
         </li>
         <li class="item">
@@ -241,12 +192,6 @@
           <p class="item-desc en">Turns voice, face, emotion, and gesture into a personalized “Sound Identity” through crossmodal correspondence and movement sonification.</p>
           <p class="item-desc ko">목소리·얼굴·감정·제스처를 교차감각 대응과 움직임 소니피케이션으로 개인화된 ‘Sound Identity’로 변환하는 시스템.</p>
           <div class="item-meta"><span>2026</span></div>
-        </li>
-        <li class="item">
-          <p class="item-title">To Fuse or Not to Fuse? Uncertainty-Aware Modality Selection for Aspect-Based Sentiment Analysis in E-Commerce</p>
-          <p class="item-desc en">Shows that multimodal fusion helps only when perceived uncertainties align, and proposes a category-level modality selection policy for e-commerce reviews.</p>
-          <p class="item-desc ko">지각된 불확실성이 정합할 때만 멀티모달 융합이 효과적임을 보이고, 카테고리 단위 모달리티 선택 정책을 제안.</p>
-          <div class="item-meta"><span>2025</span></div>
         </li>
         <li class="item">
           <p class="item-title">
@@ -266,9 +211,37 @@
       </ul>
     </section>
 
+    <!-- ───────── Awards ───────── -->
+    <section class="block" id="awards">
+      <h2 class="label"><span class="en">Awards</span><span class="ko">수상</span></h2>
+      <ul class="edu">
+        <li>
+          <div>
+            <p class="deg"><span class="en">Encouragement Award, Korea Industrial Technology R&amp;D Exhibition</span><span class="ko">대한민국 산업기술 R&amp;D 대전 장려상</span></p>
+            <p class="where"><span class="en">Selected as an outstanding startup, Seoul VR·AR Production Hub</span><span class="ko">서울 VR·AR 제작거점센터 우수 스타트업 선정</span></p>
+          </div>
+          <time>Dec 2022</time>
+        </li>
+        <li>
+          <div>
+            <p class="deg"><span class="en">Excellence Award, POSCO Youth AI·Big Data Academy</span><span class="ko">POSCO 청년 AI·Big Data 아카데미 프로젝트 우수상</span></p>
+            <p class="where"><span class="en">Convenience store consumer behavior analysis · AI counseling autonomous vehicle</span><span class="ko">편의점 소비자 행동 패턴 분석 · AI 카운셀링 자율주행차</span></p>
+          </div>
+          <time>Sep 2022</time>
+        </li>
+        <li>
+          <div>
+            <p class="deg"><span class="en">ETRI President's Award, 2022 Human Understanding AI Paper Competition</span><span class="ko">2022 휴먼이해 인공지능 논문경진대회 ETRI 연구원장상</span></p>
+            <p class="where">An Emotion Classification Model Based on Decision Fusion Using Multi-modal Data</p>
+          </div>
+          <time>Jun 2022</time>
+        </li>
+      </ul>
+    </section>
+
     <!-- ───────── Education ───────── -->
     <section class="block" id="education">
-      <h2 class="label"><span class="en">Education</span><span class="ko">학력</span></h2>
+      <h2 class="label"><span class="en">Education</span><span class="ko">학력 및 교육</span></h2>
       <ul class="edu">
         <li>
           <div>
@@ -286,10 +259,38 @@
         </li>
         <li>
           <div>
+            <p class="deg"><span class="en">POSCO Youth AI·Big Data Academy (19th cohort)</span><span class="ko">POSCO 청년 AI·Big Data 아카데미 19기 수료</span></p>
+            <p class="where">POSTECH</p>
+          </div>
+          <time>Jul – Sep 2022</time>
+        </li>
+        <li>
+          <div>
             <p class="deg"><span class="en">B.A. in Communication (Journalism &amp; Broadcasting)</span><span class="ko">커뮤니케이션학부 (신문방송학) 학사</span></p>
             <p class="where"><span class="en">Sogang University</span><span class="ko">서강대학교</span></p>
           </div>
           <time>2017 – 2022</time>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────── Certificates ───────── -->
+    <section class="block" id="certificates">
+      <h2 class="label"><span class="en">Certificates</span><span class="ko">자격증</span></h2>
+      <ul class="edu">
+        <li>
+          <div>
+            <p class="deg"><span class="en">Advanced Data Analytics Semi-Professional (ADsP)</span><span class="ko">데이터분석 준전문가 (ADsP)</span></p>
+            <p class="where"><span class="en">Korea Data Agency</span><span class="ko">한국데이터산업진흥원</span></p>
+          </div>
+          <time>Jun 2022</time>
+        </li>
+        <li>
+          <div>
+            <p class="deg"><span class="en">Engineer Information Processing</span><span class="ko">정보처리기사</span></p>
+            <p class="where"><span class="en">HRD Korea</span><span class="ko">한국산업인력공단</span></p>
+          </div>
+          <time>Aug 2021</time>
         </li>
       </ul>
     </section>
